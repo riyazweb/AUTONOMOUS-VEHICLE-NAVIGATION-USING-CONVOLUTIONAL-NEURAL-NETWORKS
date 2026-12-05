@@ -1,8 +1,10 @@
-# Autopilot [![](https://img.shields.io/github/license/sourcerer-io/hall-of-fame.svg?colorB=ff0000)](https://github.com/akshaybahadur21/Autopilot/blob/master/LICENSE.txt)  [![](https://img.shields.io/badge/Akshay-Bahadur-brightgreen.svg?colorB=ff0000)](https://akshaybahadur.com)
-
-
+# Autopilot [![](https://img.shields.io/github/license/sourcerer-io/hall-of-fame.svg?colorB=ff0000)](https://github.com/akshaybahadur21/Autopilot/blob/master/LICENSE.txt) 
 <img src="https://github.com/akshaybahadur21/BLOB/blob/master/final.gif"> 
 
+
+[![](https://img.shields.io/badge/Akshay-Bahadur-brightgreen.svg?colorB=ff0000)](https://akshaybahadur.com)
+
+ 
 
 <img width="610" height="682" alt="image" src="https://github.com/user-attachments/assets/f26ed4cf-7746-424d-b176-58ff9cdeb4f8" />
 
