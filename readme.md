@@ -1,4 +1,9 @@
 # Autopilot [![](https://img.shields.io/github/license/sourcerer-io/hall-of-fame.svg?colorB=ff0000)](https://github.com/akshaybahadur21/Autopilot/blob/master/LICENSE.txt)  [![](https://img.shields.io/badge/Akshay-Bahadur-brightgreen.svg?colorB=ff0000)](https://akshaybahadur.com)
+
+
+<img src="https://github.com/akshaybahadur21/BLOB/blob/master/final.gif"> 
+
+
 <img width="610" height="682" alt="image" src="https://github.com/user-attachments/assets/f26ed4cf-7746-424d-b176-58ff9cdeb4f8" />
 
 This code helps in getting the steering angle of self driving car. The inspiraion is taken from [Udacity Self driving car](https://github.com/udacity/CarND-Behavioral-Cloning-P3) module as well [End to End Learning for Self-Driving Cars](https://devblogs.nvidia.com/deep-learning-self-driving-cars/) module from NVIDIA
